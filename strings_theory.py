@@ -102,7 +102,7 @@ print(index) # why 6? because find func will find the index where the word in br
 
 # hard part
 
-#string formatting
+#string formatting slice([start], [stop], [step])
 text = "hello, {}. Welcome to {}!"
 formatted_text = text.format("Ura Borisov", "Holywood")
 print(formatted_text) # output - hello, Ura Borisov. Welcome to Holywood!
