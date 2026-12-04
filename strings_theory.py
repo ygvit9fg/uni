@@ -172,5 +172,5 @@ print(reversed_string) # output - HellO worlD
 #joining
 
 elements = ["apple", "banana", "grapes"]
-joined_str = ", ".join(elements) # it separate list by a specific symbol
+joined_str = ", ".join(elements) # it glue together each element through comma
 print(joined_str) # output - apple, banana, grapes

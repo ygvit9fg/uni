@@ -37,6 +37,8 @@ for pair in d3.items():
 # get()
 print(d3.get("surname")) # output - Carten
 
+# dont forget about .values()
+
 #items()
 for pair in d.items():
     print(pair) # I showed it already
