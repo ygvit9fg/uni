@@ -1,0 +1,35 @@
+from typing import List
+
+def spiral(n:int) -> List[List[int]]:
+    grid: List[List[int]] = [[0] * n for _ in range(n)]
+    top, bottom = 0 , n - 1
+    left, right = 0, n - 1
+    num = 1
+    while num <= n*n:
+        for j in range(left, right + 1):
+            grid[top][j] = num
+            num += 1
+        top += 1
+
+        for i in range(top, bottom + 1):
+            grid[i][right] = num
+            num += 1
+        right -= 1
+
+        if top <= bottom:
+            for j in range(right, left - 1, -1):
+                grid[bottom][j] = num
+                num +=1
+            bottom -= 1
+
+        if left <= right:
+            for i in range(bottom, top - 1, -1):
+                grid[i][left] = num
+                num += 1
+            left += 1
+
+    return grid
+
+n = int(input("input: "))
+for row in spiral(n):
+    print(*row)
