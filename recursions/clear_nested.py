@@ -4,8 +4,8 @@ from typing import List, Tuple, Any, Callable
 def clear_nested(sequence: List[Any]) -> List[Any]:
     clear: List[Any] = []
     for ch in sequence:
-        if isinstance(ch, (tuple, list)):
-            clear.extend(clear_nested(ch))
+        if isinstance(ch, (tuple, list)): # isinstance checks is the objects that comes as a first arg is in type of the second argument
+            clear.extend(clear_nested(ch))  # for example, here if isinstance(ch, (list, tuple)) - means "IF ch IS list OR tuple? if true: clear.extend(clear_nested(ch)"
         else:
             clear.append(ch)
     return clear
